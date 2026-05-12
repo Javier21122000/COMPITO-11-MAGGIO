@@ -151,12 +151,12 @@ const z = 5
 const perimetro = x + y + z;
 
 let tipotriangolo
- if (x === y && y === z) {
-  tipotriangolo = "equilatero";
+if (x === y && y === z) {
+   tipotriangolo = "equilatero";
 } else if (x === y || x === z || y === z) {
-  tipotriangolo = "isoscele";
+   tipotriangolo = "isoscele";
 } else {
-  tipotriangolo = "scaleno";
+   tipotriangolo = "scaleno";
 }
 console.log(`Triangolo ${tipotriangolo}, perimetro: ${perimetro}`)
 
